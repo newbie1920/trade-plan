@@ -1,0 +1,64 @@
+/* Holiday: Halloween */
+.theme-halloween {
+    --primary: #f97316;
+    --secondary: #a855f7;
+    --season-primary: #f97316;
+    --season-glow: rgba(249, 115, 22, 0.3);
+    --bg-darker: #0c0a09;
+    --bg-dark: #1c1917;
+    --bg-card: #292524;
+    --glass-bg: rgba(28, 25, 23, 0.7);
+    --gradient-text: linear-gradient(135deg, #f97316 0%, #a855f7 100%);
+}
+
+/* Holiday: Christmas specialization */
+.theme-christmas {
+    --primary: #10b981;
+    --secondary: #ef4444;
+    --season-primary: #10b981;
+    --season-glow: rgba(16, 185, 129, 0.3);
+    --bg-darker: #051410;
+    --bg-dark: #0a261b;
+    --bg-card: #0f3627;
+    --glass-bg: rgba(10, 50, 30, 0.7);
+    --gradient-text: linear-gradient(135deg, #10b981 0%, #ef4444 100%);
+}
+
+/* Holiday: Valentine / Woman's Day */
+.theme-valentine {
+    --primary: #ec4899;
+    --secondary: #8b5cf6;
+    --season-primary: #ec4899;
+    --season-glow: rgba(236, 72, 153, 0.3);
+    --bg-darker: #1a0612;
+    --bg-dark: #2d0a1f;
+    --bg-card: #3d0d2a;
+    --glass-bg: rgba(50, 10, 30, 0.7);
+    --gradient-text: linear-gradient(135deg, #ec4899 0%, #8b5cf6 100%);
+}
+
+/* Holiday: Teachers' Day */
+.theme-teacher {
+    --primary: #3b82f6;
+    --secondary: #fbbf24;
+    --season-primary: #3b82f6;
+    --season-glow: rgba(59, 130, 246, 0.3);
+    --bg-darker: #050b1a;
+    --bg-dark: #0a1530;
+    --bg-card: #101e3d;
+    --glass-bg: rgba(5, 20, 50, 0.7);
+    --gradient-text: linear-gradient(135deg, #3b82f6 0%, #fbbf24 100%);
+}
+
+/* Holiday: Children's Day */
+.theme-children {
+    --primary: #38bdf8;
+    --secondary: #fbbf24;
+    --season-primary: #38bdf8;
+    --season-glow: rgba(56, 189, 248, 0.3);
+    --bg-darker: #08121a;
+    --bg-dark: #112233;
+    --bg-card: #1a334d;
+    --glass-bg: rgba(20, 40, 60, 0.7);
+    --gradient-text: linear-gradient(135deg, #38bdf8 0%, #fbbf24 100%);
+}

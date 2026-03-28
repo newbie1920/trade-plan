@@ -1,0 +1,98 @@
+/* Holiday: Tet (Lunar New Year) specialization */
+.theme-tet {
+    --primary: #ef4444;
+    --secondary: #fcd34d;
+    --season-primary: #ef4444;
+    --season-glow: rgba(239, 68, 68, 0.4);
+    --bg-darker: #2d0606;
+    --bg-dark: #450a0a;
+    --bg-card: #5a0c0c;
+    --glass-bg: rgba(75, 10, 10, 0.7);
+    --gradient-text: linear-gradient(135deg, #ef4444 0%, #fcd34d 100%);
+}
+
+/* Holiday: Mid-Autumn (Trung Thu) */
+.theme-midautumn {
+    --primary: #fbbf24;
+    --secondary: #3b82f6;
+    --season-primary: #fbbf24;
+    --season-glow: rgba(251, 191, 36, 0.3);
+    --bg-darker: #020617;
+    --bg-dark: #0f172a;
+    --bg-card: #1e293b;
+    --glass-bg: rgba(15, 23, 42, 0.7);
+    --gradient-text: linear-gradient(135deg, #fbbf24 0%, #3b82f6 100%);
+}
+
+/* Holiday: National Day / Victory Day */
+.theme-national {
+    --primary: #ef4444;
+    --secondary: #fbbf24;
+    --season-primary: #ef4444;
+    --season-glow: rgba(239, 68, 68, 0.4);
+    --bg-darker: #2d0606;
+    --bg-dark: #450a0a;
+    --bg-card: #5a0c0c;
+    --glass-bg: rgba(75, 10, 10, 0.7);
+    --gradient-text: linear-gradient(135deg, #ef4444 0%, #fbbf24 100%);
+}
+
+.theme-hungking {
+    --primary: #b91c1c;
+    --secondary: #d97706;
+    --season-primary: #b91c1c;
+    --season-glow: rgba(185, 28, 28, 0.4);
+    --bg-darker: #2d0a0a;
+    --bg-dark: #450f0f;
+    --bg-card: #5a1515;
+    --glass-bg: rgba(60, 10, 10, 0.7);
+    --gradient-text: linear-gradient(135deg, #b91c1c 0%, #d97706 100%);
+}
+
+.theme-buddha {
+    --primary: #db2777;
+    --secondary: #eab308;
+    --season-primary: #db2777;
+    --season-glow: rgba(219, 39, 119, 0.3);
+    --bg-darker: #250519;
+    --bg-dark: #3b0a2c;
+    --bg-card: #4d0e3a;
+    --glass-bg: rgba(40, 5, 30, 0.7);
+    --gradient-text: linear-gradient(135deg, #db2777 0%, #eab308 100%);
+}
+
+.theme-doanno {
+    --primary: #059669;
+    --secondary: #fcd34d;
+    --season-primary: #059669;
+    --season-glow: rgba(5, 150, 105, 0.3);
+    --bg-darker: #061a12;
+    --bg-dark: #0a2d21;
+    --bg-card: #0f3d2e;
+    --glass-bg: rgba(5, 30, 20, 0.7);
+    --gradient-text: linear-gradient(135deg, #059669 0%, #fcd34d 100%);
+}
+
+.theme-vulan {
+    --primary: #94a3b8;
+    --secondary: #f472b6;
+    --season-primary: #94a3b8;
+    --season-glow: rgba(148, 163, 184, 0.3);
+    --bg-darker: #0f172a;
+    --bg-dark: #1e293b;
+    --bg-card: #334155;
+    --glass-bg: rgba(15, 23, 42, 0.85);
+    --gradient-text: linear-gradient(135deg, #94a3b8 0%, #f472b6 100%);
+}
+
+.theme-senior {
+    --primary: #d97706;
+    --secondary: #78350f;
+    --season-primary: #d97706;
+    --season-glow: rgba(217, 119, 6, 0.3);
+    --bg-darker: #170b02;
+    --bg-dark: #2d1604;
+    --bg-card: #3d1e06;
+    --glass-bg: rgba(40, 20, 5, 0.7);
+    --gradient-text: linear-gradient(135deg, #d97706 0%, #78350f 100%);
+}

@@ -1,0 +1,51 @@
+/* Season: Spring */
+.theme-spring {
+    --primary: #f472b6;
+    --secondary: #fbbf24;
+    --season-primary: #f472b6;
+    --season-glow: rgba(244, 114, 182, 0.3);
+    --bg-darker: #0d0a0b;
+    --bg-dark: #1a1416;
+    --bg-card: #251c1f;
+    --glass-bg: rgba(30, 20, 25, 0.7);
+    --gradient-text: linear-gradient(135deg, #f472b6 0%, #fbbf24 100%);
+}
+
+/* Season: Summer */
+.theme-summer {
+    --primary: #fbbf24;
+    --secondary: #38bdf8;
+    --season-primary: #fbbf24;
+    --season-glow: rgba(251, 191, 36, 0.3);
+    --bg-darker: #080a0c;
+    --bg-dark: #0f141a;
+    --bg-card: #161d26;
+    --glass-bg: rgba(10, 20, 30, 0.7);
+    --gradient-text: linear-gradient(135deg, #fbbf24 0%, #38bdf8 100%);
+}
+
+/* Season: Autumn */
+.theme-autumn {
+    --primary: #f97316;
+    --secondary: #78350f;
+    --season-primary: #f97316;
+    --season-glow: rgba(249, 115, 22, 0.3);
+    --bg-darker: #0c0806;
+    --bg-dark: #1a120d;
+    --bg-card: #261a13;
+    --glass-bg: rgba(30, 15, 10, 0.7);
+    --gradient-text: linear-gradient(135deg, #f97316 0%, #78350f 100%);
+}
+
+/* Season: Winter */
+.theme-winter {
+    --primary: #60a5fa;
+    --secondary: #f8fafc;
+    --season-primary: #60a5fa;
+    --season-glow: rgba(96, 165, 250, 0.3);
+    --bg-darker: #05080a;
+    --bg-dark: #0d1217;
+    --bg-card: #131a22;
+    --glass-bg: rgba(10, 20, 30, 0.7);
+    --gradient-text: linear-gradient(135deg, #60a5fa 0%, #f1f5f9 100%);
+}

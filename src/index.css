@@ -1,0 +1,12 @@
+@import "./styles/base.css";
+@import "./styles/utilities.css";
+@import "./styles/premium.css";
+@import "./styles/decorations.css";
+@import "./styles/themes/seasons.css";
+@import "./styles/themes/holidays.css";
+@import "./styles/themes/lunar.css";
+@import "./styles/themes/light-mode.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;

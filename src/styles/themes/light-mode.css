@@ -1,0 +1,215 @@
+/* ========================================
+   STITCH — Light Mode Overrides
+   High Contrast Update
+   ======================================== */
+
+.light-mode {
+    /* Backgrounds - cleaner, slightly more contrast between sections */
+    --bg-darker: #f0f2f5;
+    /* Main background - slightly darker than pure white for contrast */
+    --bg-dark: #ffffff;
+    /* Secondary background/Sidebar */
+    --bg-card: #ffffff;
+    /* Card background */
+    --bg-surface: #f7f9fc;
+    /* Input/Element background */
+    --bg-hover: #eef2f6;
+    /* Hover state */
+
+    /* Glass Effects - reduced opacity for better visibility */
+    --glass-border: rgba(0, 0, 0, 0.2);
+    /* Stronger border for separation */
+    --glass-bg: rgba(255, 255, 255, 0.98);
+
+    /* Typography - Darker for readability */
+    --text-primary: #020617;
+    /* Nearly black for main text */
+    --text-secondary: #020617;
+    /* Darker slate for secondary text */
+    --text-muted: #1e293b;
+    /* Much darker slate for muted text - highly readable */
+
+    /* Brand Colors - Adjusted for light mode contrast */
+    --primary: #0065d1;
+    /* Slightly darker blue */
+    --success: #15803d;
+    /* Darker green */
+    --warning: #b45309;
+    /* Darker amber/orange */
+    --danger: #b91c1c;
+    /* Darker red */
+    --accent: #0891b2;
+    /* Darker cyan */
+    --secondary: #7c3aed;
+    /* Darker violet */
+
+    /* Shadows - Stronger for depth */
+    --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.1);
+    --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+
+    /* Pet colors */
+    --pet-color: #0f172a;
+}
+
+/* Light Mode Seasonal Overrides - Updated for Contrast */
+.light-mode.theme-hungking,
+.light-mode.theme-victory {
+    --bg-darker: #fef2f2;
+    --bg-dark: #fff1f2;
+    --bg-card: #ffffff;
+    --bg-surface: #fff5f5;
+    --text-primary: #7f1d1d;
+    --primary: #dc2626;
+}
+
+.light-mode.theme-buddha {
+    --bg-darker: #fdf2f8;
+    --bg-dark: #fce7f3;
+    --bg-card: #ffffff;
+    --bg-surface: #fdf2f8;
+    --text-primary: #831843;
+    --primary: #be185d;
+}
+
+.light-mode.theme-doanno {
+    --bg-darker: #f0fdf4;
+    --bg-dark: #dcfce7;
+    --bg-card: #ffffff;
+    --bg-surface: #f0fdf4;
+    --text-primary: #14532d;
+    --primary: #15803d;
+}
+
+.light-mode.theme-vulan,
+.light-mode.theme-senior {
+    --bg-darker: #fff7ed;
+    --bg-dark: #ffedd5;
+    --bg-card: #ffffff;
+    --bg-surface: #fff7ed;
+    --text-primary: #7c2d12;
+    --primary: #c2410c;
+}
+
+.light-mode.theme-newyear,
+.light-mode.theme-businessman {
+    --bg-darker: #f0f9ff;
+    --bg-dark: #e0f2fe;
+    --text-primary: #0c4a6e;
+    --primary: #0284c7;
+}
+
+.light-mode.theme-woman83,
+.light-mode.theme-woman2010 {
+    --bg-darker: #fff1f2;
+    --bg-dark: #ffe4e6;
+    --text-primary: #881337;
+    --primary: #e11d48;
+}
+
+.light-mode.theme-family {
+    --bg-darker: #fff1f2;
+    --bg-dark: #ffe4e6;
+    --text-primary: #be123c;
+    --primary: #e11d48;
+}
+
+.light-mode.theme-martyr {
+    --bg-darker: #f8fafc;
+    --bg-dark: #f1f5f9;
+    --text-primary: #0f172a;
+    --primary: #334155;
+}
+
+.light-mode.theme-men {
+    --bg-darker: #eff6ff;
+    --bg-dark: #dbeafe;
+    --text-primary: #1e3a8a;
+    --primary: #2563eb;
+}
+
+.light-mode.theme-spring {
+    --bg-darker: #fdf4ff;
+    --bg-dark: #fae8ff;
+    --text-primary: #701a75;
+    --primary: #a21caf;
+}
+
+.light-mode.theme-summer {
+    --bg-darker: #fffbeb;
+    --bg-dark: #fef3c7;
+    --text-primary: #713f12;
+    --primary: #b45309;
+}
+
+.light-mode.theme-autumn {
+    --bg-darker: #fff7ed;
+    --bg-dark: #ffedd5;
+    --text-primary: #7c2d12;
+    --primary: #ea580c;
+}
+
+.light-mode.theme-winter {
+    --bg-darker: #f0f9ff;
+    --bg-dark: #e0f2fe;
+    --text-primary: #0c4a6e;
+    --primary: #0284c7;
+}
+
+.light-mode.theme-tet,
+.light-mode.theme-national {
+    --bg-darker: #fef2f2;
+    --bg-dark: #fee2e2;
+    --bg-card: #ffffff;
+    --bg-surface: #fef2f2;
+    --text-primary: #7f1d1d;
+    --primary: #dc2626;
+}
+
+.light-mode.theme-halloween {
+    --bg-darker: #fafaf9;
+    --bg-dark: #e7e5e4;
+    --bg-card: #ffffff;
+    --bg-surface: #fafaf9;
+    --text-primary: #0c0a09;
+    --primary: #44403c;
+}
+
+.light-mode.theme-midautumn {
+    --bg-darker: #fefce8;
+    --bg-dark: #fef9c3;
+    --bg-card: #ffffff;
+    --bg-surface: #fffdea;
+    --text-primary: #312e81;
+    --primary: #4f46e5;
+}
+
+.light-mode.theme-christmas {
+    --bg-darker: #f0fdf4;
+    --bg-dark: #dcfce7;
+    --bg-card: #ffffff;
+    --bg-surface: #f0fdf4;
+    --text-primary: #064e3b;
+    --primary: #16a34a;
+}
+
+.light-mode.theme-valentine {
+    --bg-darker: #fff1f2;
+    --bg-dark: #ffe4e6;
+    --text-primary: #9f1239;
+    --primary: #e11d48;
+}
+
+.light-mode.theme-teacher {
+    --bg-darker: #eff6ff;
+    --bg-dark: #dbeafe;
+    --text-primary: #172554;
+    --primary: #1d4ed8;
+}
+
+.light-mode.theme-children {
+    --bg-darker: #f0f9ff;
+    --bg-dark: #e0f2fe;
+    --text-primary: #0c4a6e;
+    --primary: #0284c7;
+}
